@@ -3,7 +3,7 @@
 A **2-layer, resistorless, 30-LED interactive PCB earring** (`26.2 × 31.8 mm`, `0.8 mm` FR4) driven by a single **ATtiny406** microcontroller and a replaceable **CR1220** coin cell.
 
 <p align="center">
-  <img src="docs/showcase-lit-blue.png" alt="Snowflake Compact Lit 3D Render (Blue)" width="44%" />
+  <img src="docs/3d-angled-black.png" alt="Snowflake Compact 3D Perspective (Black)" width="48%" />
   &nbsp;&nbsp;
   <img src="docs/showcase-lit-black.png" alt="Snowflake Compact Lit 3D Render (Black)" width="44%" />
 </p>
@@ -29,14 +29,8 @@ A **2-layer, resistorless, 30-LED interactive PCB earring** (`26.2 × 31.8 mm`, 
 ## 3D Views & Schematic
 
 <p align="center">
-  <img src="docs/3d-angled-blue.png" alt="3D Perspective Blue" width="46%" />
-  &nbsp;&nbsp;
-  <img src="docs/3d-angled-black.png" alt="3D Perspective Black" width="46%" />
-</p>
-
-<p align="center">
-  <img src="docs/front-blue.png" alt="Front 3D" width="32%" />
-  <img src="docs/back-blue.png" alt="Back 3D" width="32%" />
+  <img src="docs/front-black.png" alt="Front 3D (Black)" width="32%" />
+  <img src="docs/back-black.png" alt="Back 3D (Black)" width="32%" />
   <img src="docs/schematic.png" alt="Schematic" width="32%" />
 </p>
 
