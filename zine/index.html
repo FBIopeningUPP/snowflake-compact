@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Snowflake Compact — Hardware Zine</title>
+  <style>
+    @page {
+      size: A5 portrait;
+      margin: 0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+      background: #0d1520;
+      color: #16202e;
+      line-height: 1.45;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+    .page {
+      width: 148mm;
+      height: 210mm;
+      background: #f7f9fc;
+      margin: 12px auto;
+      padding: 12mm 11mm;
+      position: relative;
+      overflow: hidden;
+      page-break-after: always;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+    }
+    @media print {
+      body { background: none; }
+      .page { margin: 0; box-shadow: none; }
+    }
+    .page.cover {
+      background: linear-gradient(155deg, #0b1628 0%, #122b49 58%, #1c4470 100%);
+      color: #f0f6ff;
+    }
+    .mono { font-family: "JetBrains Mono", "Fira Code", ui-monospace, monospace; }
+    .tag {
+      display: inline-block;
+      font-size: 8.5pt;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 2.5pt 7pt;
+      border-radius: 3pt;
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      color: #a7d0ff;
+    }
+    .tag-dark {
+      display: inline-block;
+      font-size: 7.5pt;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      padding: 2pt 6pt;
+      border-radius: 3pt;
+      background: #e1ecf8;
+      color: #16447a;
+      font-weight: 700;
+    }
+    .cover h1 {
+      font-size: 27pt;
+      font-weight: 800;
+      line-height: 1.05;
+      margin: 10pt 0 6pt;
+      letter-spacing: -0.02em;
+    }
+    .cover .subtitle {
+      font-size: 10.5pt;
+      color: #b7d3f2;
+      max-width: 92%;
+    }
+    .cover-img-wrap {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8mm;
+      margin: 8mm 0;
+    }
+    .cover-img-wrap img {
+      width: 54mm;
+      height: auto;
+      filter: drop-shadow(0 8px 18px rgba(0,0,0,0.45));
+    }
+    .cover-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4pt;
+      border-top: 1px solid rgba(255,255,255,0.2);
+      padding-top: 8pt;
+      font-size: 8.5pt;
+    }
+    .cover-stats div strong {
+      display: block;
+      font-size: 12pt;
+      color: #ffffff;
+    }
+    .cover-stats div span { color: #9dc2eb; font-size: 7.5pt; }
+
+    h2 {
+      font-size: 15pt;
+      font-weight: 800;
+      color: #0e2542;
+      margin: 4pt 0 6pt;
+      border-bottom: 2px solid #1e5fa8;
+      padding-bottom: 3pt;
+    }
+    h3 {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #184a85;
+      margin: 7pt 0 3pt;
+    }
+    p, li { font-size: 8.8pt; color: #243347; }
+    ul { padding-left: 13pt; margin-bottom: 6pt; }
+    li { margin-bottom: 2.5pt; }
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7mm;
+      align-items: start;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #d5e0ec;
+      border-radius: 5pt;
+      padding: 6pt 8pt;
+      margin-bottom: 6pt;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 7.8pt;
+      margin: 4pt 0;
+    }
+    th, td {
+      border-bottom: 1px solid #dce5ef;
+      padding: 3.2pt 4pt;
+      text-align: left;
+    }
+    th {
+      background: #eaf1f8;
+      color: #13365f;
+      font-weight: 700;
+    }
+    .img-box {
+      background: #ffffff;
+      border: 1px solid #d5e0ec;
+      border-radius: 5pt;
+      padding: 4pt;
+      text-align: center;
+    }
+    .img-box img { max-width: 100%; height: auto; display: block; margin: 0 auto; }
+    .caption { font-size: 7.2pt; color: #556a82; margin-top: 3pt; }
+    .footer {
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.2pt;
+      color: #6b7f96;
+      border-top: 1px solid #dce5ef;
+      padding-top: 4pt;
+      margin-top: auto;
+    }
+    .cover .footer {
+      border-top-color: rgba(255,255,255,0.2);
+      color: #9dc2eb;
+    }
+    .mode-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5pt;
+      margin-top: 4pt;
+    }
+    .mode-card {
+      background: #ffffff;
+      border: 1px solid #d5e0ec;
+      border-left: 3px solid #1e5fa8;
+      border-radius: 4pt;
+      padding: 5pt 7pt;
+    }
+    .mode-card strong { font-size: 8.5pt; color: #0e2542; display: block; }
+    .mode-card span { font-size: 7.6pt; color: #394e66; }
+    .callout {
+      background: #e8f2fc;
+      border-left: 3.5px solid #1e5fa8;
+      padding: 6pt 8pt;
+      border-radius: 0 4pt 4pt 0;
+      font-size: 8.2pt;
+      margin: 5pt 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- PAGE 1: COVER -->
+  <section class="page cover">
+    <div>
+      <span class="tag mono">DIY Hardware Zine • Issue 01</span>
+      <h1>Snowflake<br/>Compact</h1>
+      <p class="subtitle">A 2-layer, resistorless, 30-LED interactive PCB earring powered by a single ATtiny406 and a CR1220 coin cell.</p>
+    </div>
+
+    <div class="cover-img-wrap">
+      <img src="../docs/front-blue.png" alt="Snowflake Front 3D" />
+      <img src="../docs/back-blue.png" alt="Snowflake Back 3D" />
+    </div>
+
+    <div>
+      <div class="cover-stats mono">
+        <div><strong>26×32mm</strong><span>0.8 mm FR4</span></div>
+        <div><strong>30 LEDs</strong><span>1206/0805/0603</span></div>
+        <div><strong>1 Chip</strong><span>ATtiny406-MFR</span></div>
+        <div><strong>0 Ω</strong><span>0 Resistors</span></div>
+      </div>
+      <div class="footer mono" style="margin-top: 8pt;">
+        <span>github.com/FBIopeningUPP/snowflake-compact</span>
+        <span>01 / 06</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAGE 2: DESIGN PHILOSOPHY -->
+  <section class="page">
+    <div>
+      <span class="tag-dark mono">01 • Architecture</span>
+      <h2>Minimalist Earring Engineering</h2>
+      <p>Designing wearable electronics means fighting weight, thickness, and cost on every millimeter of FR4. Previous revisions used a 4-layer board, a dedicated QFN-32 LED driver, and six decoupling capacitors. <strong>Snowflake Compact V3</strong> strips the design down to the essentials:</p>
+
+      <div class="two-col" style="margin-top: 6pt;">
+        <div class="card">
+          <h3>What Was Cut</h3>
+          <ul>
+            <li><strong>4 layers → 2 layers:</strong> Standard 0.8 mm HASL stackup cuts fab cost dramatically.</li>
+            <li><strong>2 ICs → 1 IC:</strong> ATtiny406 drives all 30 LEDs directly via 6-pin Charlieplexing.</li>
+            <li><strong>6 caps → 1 cap:</strong> A single 4.7 µF 0603 capacitor sits right next to U1.</li>
+            <li><strong>0 resistors:</strong> GPIO impedance + CR1220 ESR naturally cap peak current.</li>
+          </ul>
+        </div>
+        <div class="img-box">
+          <img src="../docs/front-black.png" alt="Black Solder Mask Variant" style="max-height: 48mm;" />
+          <div class="caption">Black solder mask + white silkscreen crystal art</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Why 0.8 mm + HASL + Silkscreen Art?</strong><br/>
+        At 0.8 mm thickness, the bare PCB weighs ~0.67 g (roughly half of a 1.6 mm board) at the same fab price. Skipping ENIG for HASL and keeping all copper masked under blue or black solder mask lets crisp white silkscreen snowflake filigree shine without exposed solder bumps.
+      </div>
+    </div>
+    <div class="footer mono">
+      <span>Snowflake Compact V3</span>
+      <span>02 / 06</span>
+    </div>
+  </section>
+
+  <!-- PAGE 3: CHARLIEPLEXING & SCHEMATIC -->
+  <section class="page">
+    <div>
+      <span class="tag-dark mono">02 • Electronics</span>
+      <h2>6-Pin Charlieplex Matrix</h2>
+      <p>With <strong>N = 6</strong> tri-state GPIO pins (<code>L0–L5</code>), Charlieplexing addresses <strong>N × (N − 1) = 30</strong> individual LEDs. Every snowflake arm shares one common anode line, while its 5 LEDs return to the other 5 lines:</p>
+
+      <div class="card mono" style="font-size: 7.4pt; line-height: 1.5;">
+        L0 = PC3 (Pin 18) → Arm 1 Anodes (D1–D5)<br/>
+        L1 = PC0 (Pin 15) → Arm 2 Anodes (D6–D10)<br/>
+        L2 = PB3 (Pin 11) → Arm 3 Anodes (D11–D15)<br/>
+        L3 = PA7 (Pin 8)  → Arm 4 Anodes (D16–D20)<br/>
+        L4 = PA4 (Pin 5)  → Arm 5 Anodes (D21–D25)<br/>
+        L5 = PA2 (Pin 1)  → Arm 6 Anodes (D26–D30)
+      </div>
+
+      <div class="img-box" style="margin-top: 5pt;">
+        <img src="../docs/schematic.png" alt="Snowflake Schematic" style="max-height: 82mm;" />
+        <div class="caption">Complete KiCad schematic — ATtiny406, 30 LEDs, SW1, BT1, C1, and UPDI test points</div>
+      </div>
+
+      <p style="margin-top: 5pt;"><strong>Critical LED Rule:</strong> Use <strong>low-V<sub>F</sub> warm-white LEDs (V<sub>F</sub> ≤ 2.8 V)</strong> so they stay bright across the CR1220's 3.0 V → 2.7 V discharge curve.</p>
+    </div>
+    <div class="footer mono">
+      <span>Snowflake Compact V3</span>
+      <span>03 / 06</span>
+    </div>
+  </section>
+
+  <!-- PAGE 4: FIRMWARE & 6 EFFECTS -->
+  <section class="page">
+    <div>
+      <span class="tag-dark mono">03 • Firmware</span>
+      <h2>6-Mode C Firmware (No Arduino)</h2>
+      <p>Written in bare-metal AVR C for <code>ATtiny406</code> running at <code>1.25 MHz</code> (20 MHz / 16) with RTC PIT wakeups from <code>SLEEP_MODE_PWR_DOWN</code>. Rapid time-multiplexing (220 µs per dot) creates multi-LED animations on a single coin cell.</p>
+
+      <div class="mode-grid">
+        <div class="mode-card">
+          <strong>0 • Twinkle &amp; Shimmer</strong>
+          <span>3 random LEDs multiplexed per tick for a soft firefly sparkle.</span>
+        </div>
+        <div class="mode-card">
+          <strong>1 • Radial Bloom</strong>
+          <span>Pulses outward: 1206 inner → 0805 mid → side branches → 0603 tips.</span>
+        </div>
+        <div class="mode-card">
+          <strong>2 • Comet Spin</strong>
+          <span>Lights all 5 LEDs on one arm at a time, sweeping 360°.</span>
+        </div>
+        <div class="mode-card">
+          <strong>3 • Swirling Spiral</strong>
+          <span>Walks both rotationally and radially across all 30 LEDs.</span>
+        </div>
+        <div class="mode-card">
+          <strong>4 • Dual-Helix</strong>
+          <span>Spins opposite arm pairs together in a symmetrical bar.</span>
+        </div>
+        <div class="mode-card">
+          <strong>5 • Crystal Avalanche</strong>
+          <span>High-energy bursts alternating rings, branches, and random sparks.</span>
+        </div>
+      </div>
+
+      <div class="card" style="margin-top: 7pt;">
+        <h3>Controls &amp; Power Protection</h3>
+        <ul>
+          <li><strong>Short press (SW1):</strong> Cycle through all 6 effects (inner ring flashes to confirm).</li>
+          <li><strong>Hold ~0.75 s:</strong> Enter ultra-low-power deep sleep; press again to wake.</li>
+          <li><strong>Low-battery guard:</strong> Internal ADC checks V<sub>CC</sub> against 1.1 V bandgap; sleeps below ~2.65 V.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer mono">
+      <span>firmware/main.c • avr-gcc</span>
+      <span>04 / 06</span>
+    </div>
+  </section>
+
+  <!-- PAGE 5: BOM -->
+  <section class="page">
+    <div>
+      <span class="tag-dark mono">04 • Bill of Materials</span>
+      <h2>34 Soldered Parts Per Earring</h2>
+      <table>
+        <thead>
+          <tr><th>Ref</th><th>Qty</th><th>Part</th><th>Package</th></tr>
+        </thead>
+        <tbody>
+          <tr><td class="mono">U1</td><td>1</td><td>ATTINY406-MNR / -MFR</td><td class="mono">VQFN-20 3×3mm</td></tr>
+          <tr><td class="mono">D1,6,11,16,21,26</td><td>6</td><td>Warm-White Low-V<sub>F</sub> LED</td><td class="mono">1206</td></tr>
+          <tr><td class="mono">D2,7,12,17,22,27</td><td>6</td><td>Warm-White Low-V<sub>F</sub> LED</td><td class="mono">0805</td></tr>
+          <tr><td class="mono">Other D1–D30</td><td>18</td><td>Warm-White Low-V<sub>F</sub> LED</td><td class="mono">0603</td></tr>
+          <tr><td class="mono">C1</td><td>1</td><td>4.7 µF 6.3V+ X5R/X7R</td><td class="mono">0603</td></tr>
+          <tr><td class="mono">SW1</td><td>1</td><td>ALPS SKRK Tactile Switch</td><td class="mono">3.9×2.9mm SMD</td></tr>
+          <tr><td class="mono">BT1</td><td>1</td><td>Keystone 3000 Retainer</td><td class="mono">CR1220 SMD</td></tr>
+          <tr><td class="mono">Cell</td><td>1</td><td>CR1220 3V Lithium</td><td class="mono">12.5×2.0mm</td></tr>
+        </tbody>
+      </table>
+
+      <div class="card" style="margin-top: 6pt;">
+        <h3>Recommended PCB Fab Settings</h3>
+        <ul>
+          <li><strong>Layers / Thickness:</strong> 2 Layers, <code>0.8 mm</code> FR4 (lightest earring weight).</li>
+          <li><strong>Color / Silkscreen:</strong> <strong>Blue</strong> or <strong>Black</strong> mask with <strong>White</strong> silkscreen.</li>
+          <li><strong>Surface Finish:</strong> <strong>HASL</strong> (cheapest) or <strong>Lead-Free HASL</strong> (skin-safe).</li>
+          <li><strong>Min Rules:</strong> <code>0.10 mm</code> (4 mil) track/clearance, <code>0.20 mm</code> drill / <code>0.35 mm</code> via.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer mono">
+      <span>production/JLCPCB-BOM.csv</span>
+      <span>05 / 06</span>
+    </div>
+  </section>
+
+  <!-- PAGE 6: ASSEMBLY & FLASHING -->
+  <section class="page">
+    <div>
+      <span class="tag-dark mono">05 • Build &amp; Flash</span>
+      <h2>Assembly &amp; UPDI Bring-Up</h2>
+      <ol style="padding-left: 14pt; font-size: 8.6pt; color: #243347;">
+        <li style="margin-bottom: 4pt;"><strong>Reflow / Hot-Air Solder:</strong> Apply solder paste to front pads (<code>U1</code>, <code>C1</code>, <code>SW1</code>, <code>D1–D30</code>). Verify LED polarity (cathode pad 1 faces outward on arms).</li>
+        <li style="margin-bottom: 4pt;"><strong>Rear Battery Retainer:</strong> Solder <code>BT1</code> (Keystone 3000) on the back. Do <em>not</em> put excess solder on the center negative pad so the cell seats flat.</li>
+        <li style="margin-bottom: 4pt;"><strong>Flash via UPDI (No Battery!):</strong> Remove the CR1220 cell. Power at regulated <code>3.0 V</code> and connect a UPDI programmer to the 3 front test pads:
+          <div class="mono" style="background:#fff; border:1px solid #d5e0ec; padding:4pt 6pt; margin-top:3pt; border-radius:3pt; font-size:7.6pt;">
+            TP1 = UPDI (+2.2, -5.5 mm) &nbsp;|&nbsp; TP2 = VCC (-2.2, -5.5 mm) &nbsp;|&nbsp; TP3 = GND (-2.2, +3.5 mm)
+          </div>
+        </li>
+        <li style="margin-bottom: 4pt;"><strong>Compile &amp; Upload:</strong> Run <code>./firmware/build.sh</code> with <code>avr-gcc</code> and flash <code>snowflake.hex</code> via <code>pymcuprog</code> or <code>avrdude</code>.</li>
+        <li><strong>Jewellery Hardware:</strong> Add a lightweight jump ring &amp; ear hook through the <code>1.2 mm</code> plated hanger hole (<code>H1</code>).</li>
+      </ol>
+
+      <div class="callout" style="margin-top: 8pt;">
+        <strong>Safety Note:</strong> Never feed 5 V or charging current into a primary CR1220 lithium coin cell. Always remove the cell during soldering and UPDI programming.
+      </div>
+    </div>
+    <div class="footer mono">
+      <span>Open Hardware • Snowflake Compact</span>
+      <span>06 / 06</span>
+    </div>
+  </section>
+
+</body>
+</html>

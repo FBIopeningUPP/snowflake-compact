@@ -1,0 +1,1456 @@
+(kicad_sch (version 20250114) (generator "eeschema") (uuid "24dcb5db-17d4-486d-9456-fbaa4523dd92") (paper "A3") (lib_symbols (symbol "MCU_Microchip_ATtiny:ATtiny406-M"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "U"
+			(at -12.7 21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "ATtiny406-M"
+			(at 2.54 -21.59 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Footprint" "Package_DFN_QFN:VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://ww1.microchip.com/downloads/en/DeviceDoc/Microchip%208bit%20mcu%20AVR%20ATtiny406%20data%20sheet%2040001976A.pdf"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "20MHz, 4kB Flash, 256B SRAM, 128B EEPROM, VQFN-20"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "AVR 8bit Microcontroller tinyAVR"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "VQFN*1EP*3x3mm*P0.4mm*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "ATtiny406-M_0_1"
+			(rectangle
+				(start -12.7 -20.32)
+				(end 12.7 20.32)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "ATtiny406-M_1_1"
+			(pin bidirectional line
+				(at 15.24 12.7 180)
+				(length 2.54)
+				(name "PA2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 10.16 180)
+				(length 2.54)
+				(name "PA3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -22.86 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 22.86 270)
+				(length 2.54)
+				(name "VCC"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 7.62 180)
+				(length 2.54)
+				(name "PA4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 5.08 180)
+				(length 2.54)
+				(name "PA5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 2.54 180)
+				(length 2.54)
+				(name "PA6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 0 180)
+				(length 2.54)
+				(name "PA7"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "8"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -17.78 180)
+				(length 2.54)
+				(name "PB5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "9"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -15.24 180)
+				(length 2.54)
+				(name "PB4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "10"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -12.7 180)
+				(length 2.54)
+				(name "PB3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -10.16 180)
+				(length 2.54)
+				(name "PB2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -7.62 180)
+				(length 2.54)
+				(name "PB1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "13"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 -5.08 180)
+				(length 2.54)
+				(name "PB0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -15.24 -5.08 0)
+				(length 2.54)
+				(name "PC0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -15.24 -7.62 0)
+				(length 2.54)
+				(name "PC1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "16"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -15.24 -10.16 0)
+				(length 2.54)
+				(name "PC2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "17"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at -15.24 -12.7 0)
+				(length 2.54)
+				(name "PC3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "18"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 17.78 180)
+				(length 2.54)
+				(name "~{RESET}/PA0"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "19"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin bidirectional line
+				(at 15.24 15.24 180)
+				(length 2.54)
+				(name "PA1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "20"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -22.86 90)
+				(length 2.54)
+				(hide yes)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "21"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:Battery_Cell"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 2.54 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "battery cell"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Battery_Cell_0_1"
+			(rectangle
+				(start -2.286 1.778)
+				(end 2.286 1.524)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.524 1.016)
+				(end 1.524 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.778) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 3.048) (xy 1.778 3.048)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.556) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Battery_Cell_1_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)) (symbol (lib_id "MCU_Microchip_ATtiny:ATtiny406-M") (at 39.37 80.01 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4f85eee5-c0d6-455f-81aa-7749dcba8a9b") (property "Reference" "U1" (at 42.37 78.01 0) (effects (font (size 1 1)))) (property "Value" "ATTINY406-MNR" (at 42.37 82.01 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_VQFN-20-1EP_3x3mm_P0.4mm_EP1.7x1.7mm" (at 42.37 80.01 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "b4fc8949-6913-4eff-8137-8768a3287379")) (pin "2" (uuid "965257f4-f191-4e0f-922c-596910820e9d")) (pin "3" (uuid "24e6bc55-e0f4-4f4d-9947-9381d43437b9")) (pin "4" (uuid "5f7d8df9-687f-4040-9daa-3680fa11c0e7")) (pin "5" (uuid "db9e8a94-380c-46d4-a15c-7abc97a0346c")) (pin "6" (uuid "4b3f1a53-846e-460a-8d32-a8068e12fffa")) (pin "7" (uuid "ff74a1db-9ffa-4268-8249-c27a4f4d5e11")) (pin "8" (uuid "230de572-35d9-402e-9cc9-1ad62cbc8e24")) (pin "9" (uuid "e30c7e79-d7ef-40cf-ae36-543da371b933")) (pin "10" (uuid "34775f1e-fd3d-434c-9744-091ae9d50504")) (pin "11" (uuid "4fc41167-818a-47fc-8e8b-cb0e217e213a")) (pin "12" (uuid "fa0e6202-cb07-4070-ba4b-2019ed918530")) (pin "13" (uuid "5488cc70-80e7-4bb3-8482-8704980bf809")) (pin "14" (uuid "8ed5e28c-079f-464a-987e-902ea7606fbd")) (pin "15" (uuid "d98f87c0-c089-47bb-b70f-9c9a91e50a3a")) (pin "16" (uuid "ce7751e2-8273-4016-9c21-711859ef0c08")) (pin "17" (uuid "18e78018-5801-4adf-8f22-da3107a2c6eb")) (pin "18" (uuid "d4f2feef-3932-4c55-b3df-433a1ab81d60")) (pin "19" (uuid "7cf9959f-7326-4bf7-b559-df8d5401a6aa")) (pin "20" (uuid "b856b3ec-08ee-42f6-aae1-c01ad091fb4e")) (pin "21" (uuid "8e0a64b8-b9fa-4cf7-bd91-5e65d525b04e")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "U1") (unit 1)))))(label "L5" (at 54.61 67.31 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "06683a16-2be7-416d-bc5a-343018618736"))(no_connect (at 54.61 69.85) (uuid "013b580f-1844-49fa-8315-8025f26e86e3"))(label "GND" (at 39.37 102.87 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "916965d3-64bd-4b03-9bd5-456458edf038"))(label "VCC" (at 39.37 57.15 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "6ad35133-99f4-4377-ba52-39715ebc9ff8"))(label "L4" (at 54.61 72.39 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "e7fbcd93-5cb7-4006-a694-51fcef9ef5ac"))(no_connect (at 54.61 74.93) (uuid "2e157d9a-c2bd-4e82-b133-1849cfac7a98"))(no_connect (at 54.61 77.47) (uuid "12d291a3-cd3c-42d4-9036-56dd25d3ef07"))(label "L3" (at 54.61 80.01 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "331e0b48-95d3-47bf-ac3e-5c88072b5ec7"))(no_connect (at 54.61 97.79) (uuid "ba7971eb-57ca-4734-99c3-f0e4ecbb1558"))(no_connect (at 54.61 95.25) (uuid "41f8d3ff-4722-4e55-a88f-02b3870cc6ad"))(label "L2" (at 54.61 92.71 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3f8a66da-6506-4744-9710-771e84e537f0"))(no_connect (at 54.61 90.17) (uuid "f11e09c1-423e-45d4-9431-3b0cd4f3711d"))(label "BUTTON" (at 54.61 87.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3620f9d7-e148-4c8d-af17-3185076fb5fc"))(no_connect (at 54.61 85.09) (uuid "b3e6bd17-1017-4250-b549-cf92dd485f0a"))(label "L1" (at 24.13 85.09 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "25d87fd2-cf32-4274-89e8-08307bb87ac7"))(no_connect (at 24.13 87.63) (uuid "80d8a8f2-7f01-4b28-814b-7dcf98480925"))(no_connect (at 24.13 90.17) (uuid "e4bbec67-081b-45a4-8986-861097de0d4b"))(label "L0" (at 24.13 92.71 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "dc5a0c9f-e550-4e76-ac7b-56e098a7f163"))(label "UPDI" (at 54.61 62.23 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "cd152588-f8e0-4dd8-851f-f44bccfc8d6b"))(no_connect (at 54.61 64.77) (uuid "16a53acc-dbb9-4065-8f93-2259f472ac8f"))(label "GND" (at 39.37 102.87 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "fa7247ba-e628-41a3-b63d-3c33c6d86c08"))(text "ARM 1 (Anode L0)" (at 98 37 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "6a4be692-dd4b-47fa-96b5-808295e1a471"))(symbol (lib_id "Device:LED") (at 110.49 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2678be39-73ae-4e98-8a76-0c72e6cbf738") (property "Reference" "D1" (at 113.49 42.45 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 46.45 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 44.45 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "6dbc6529-7864-426f-bd58-83731815fe3d")) (pin "2" (uuid "8737f6f5-0899-462d-9470-12ee2440be79")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D1") (unit 1)))))(label "L1" (at 106.68 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "387b2600-a194-4be1-b827-32bbf1e34068"))(label "L0" (at 114.3 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "36a595fa-e07e-4925-b7d8-ee5e4e776fa4"))(symbol (lib_id "Device:LED") (at 165.1 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6948b1e6-4094-4615-a5df-bb0615eb3810") (property "Reference" "D2" (at 168.1 42.45 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 46.45 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 44.45 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "3be1386a-0b89-4fb4-bcf8-390285220db8")) (pin "2" (uuid "967da697-a8de-4dfd-846b-ae4f284ac804")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D2") (unit 1)))))(label "L2" (at 161.29 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "83246fae-0c90-465d-b774-2e46f93b9991"))(label "L0" (at 168.91 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "7ff3f988-70af-421d-9a4c-7ba8412cf81e"))(symbol (lib_id "Device:LED") (at 219.71 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "76f41508-735f-4faa-9b21-1e099cc7b8b1") (property "Reference" "D3" (at 222.71 42.45 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 46.45 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 44.45 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "1a7dbb81-88a1-4bac-9d45-7c8ab07f6456")) (pin "2" (uuid "3b10195c-79a0-42b5-89d3-ffe1780bc1ba")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D3") (unit 1)))))(label "L3" (at 215.9 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "33e2a837-4e0c-44f3-8ddf-3e36005eaae2"))(label "L0" (at 223.52 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3ae9fe89-0ba7-4810-8d42-4ddc2056150a"))(symbol (lib_id "Device:LED") (at 275.59000000000003 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dbcf1224-cbf3-41b9-8a52-3f4462533e2d") (property "Reference" "D4" (at 278.59000000000003 42.45 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 46.45 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 44.45 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "d7b39146-35ed-4de3-9e78-8b986eea23a1")) (pin "2" (uuid "8d87bead-700d-44ff-824a-094ba7852eca")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D4") (unit 1)))))(label "L4" (at 271.78 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "442c51ec-9cac-45d6-875a-4c13b32bfd2a"))(label "L0" (at 279.4 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "82198fd0-273f-410d-8816-e9b32ec1d10d"))(symbol (lib_id "Device:LED") (at 330.2 44.45 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "52dbf212-6d71-4a12-8e08-b1a2d2b01537") (property "Reference" "D5" (at 333.2 42.45 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 46.45 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 44.45 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "c3f6b535-d55a-48c4-8f55-162dd27ef03c")) (pin "2" (uuid "171326b2-c633-4010-b265-3b54dbbb93a5")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D5") (unit 1)))))(label "L5" (at 326.39 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "cff9995a-ab87-4091-8185-672cf3325104"))(label "L0" (at 334.01 44.45 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f7825f95-d9f0-4357-b03e-e5ca51da64b6"))(text "ARM 2 (Anode L1)" (at 98 71 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "1ac2a855-56a3-47b8-8be2-a214c939ce99"))(symbol (lib_id "Device:LED") (at 110.49 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "867b3045-6c7f-42ba-87a2-0e7fb0649871") (property "Reference" "D6" (at 113.49 76.74 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 80.74 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 78.74 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "9c382495-c8d5-4211-b2c5-47af10b4d1ef")) (pin "2" (uuid "4fc16d30-105c-4863-9c18-4cca2a8415e0")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D6") (unit 1)))))(label "L0" (at 106.68 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "177c1f4e-6030-45b1-993d-d7590cd55a57"))(label "L1" (at 114.3 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "38525e2d-524c-4276-8af0-dda4ab7349ef"))(symbol (lib_id "Device:LED") (at 165.1 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "14ee067d-33c3-4474-9f63-24968a6c6508") (property "Reference" "D7" (at 168.1 76.74 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 80.74 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 78.74 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "5291fc7f-00e7-4f62-820c-f139c2cb24cf")) (pin "2" (uuid "29789cc2-ae63-4424-8827-8505bcd3ee4e")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D7") (unit 1)))))(label "L2" (at 161.29 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "405aa889-f3d6-408b-bab8-82be4c47b34c"))(label "L1" (at 168.91 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f47aa2d9-c771-4246-9012-42819faf8990"))(symbol (lib_id "Device:LED") (at 219.71 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "492ab1b6-ee2c-455f-9381-6d78a94959ff") (property "Reference" "D8" (at 222.71 76.74 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 80.74 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 78.74 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "c8ac8297-17d3-4405-a9fe-830bb937d11c")) (pin "2" (uuid "4a53f707-19c8-447a-bd3a-e1465a4af894")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D8") (unit 1)))))(label "L3" (at 215.9 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f7cf16fd-7c6b-4d36-8823-560d1dff9578"))(label "L1" (at 223.52 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "99aecc3a-0392-44c7-86b7-f75dd7719080"))(symbol (lib_id "Device:LED") (at 275.59000000000003 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0dc6ef8c-9d04-4b2a-ae29-c3fc3c35406a") (property "Reference" "D9" (at 278.59000000000003 76.74 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 80.74 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 78.74 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "61b65c3e-5202-4f11-9351-bdea9a8d3fe9")) (pin "2" (uuid "96ca1309-3b4d-4f9c-98c3-bf1cecc2101e")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D9") (unit 1)))))(label "L4" (at 271.78 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "5e3944ed-f5d9-43ac-985e-7075f6af30ac"))(label "L1" (at 279.4 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "39a2c0ac-d92a-49fc-95fe-7e79537709f0"))(symbol (lib_id "Device:LED") (at 330.2 78.74 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "145b89f0-7ed1-4688-bcf4-4546671b4262") (property "Reference" "D10" (at 333.2 76.74 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 80.74 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 78.74 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "bb38177b-d1f0-4762-8eb4-468b129b86f8")) (pin "2" (uuid "aa3bf400-6a8e-4814-b53b-92bdbc7b57b1")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D10") (unit 1)))))(label "L5" (at 326.39 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f2ed396b-4ea8-4ed5-9a17-037dacacd368"))(label "L1" (at 334.01 78.74 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "c9b00d11-1d1c-401d-a3f6-5601ad892497"))(text "ARM 3 (Anode L2)" (at 98 105 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "501ac034-eb25-43f1-9412-da2784a36fe2"))(symbol (lib_id "Device:LED") (at 110.49 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d4906536-b2d2-4a71-80ab-b926fe8689f7") (property "Reference" "D11" (at 113.49 111.03 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 115.03 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 113.03 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "71e29363-d30c-4d80-834c-89539c2df783")) (pin "2" (uuid "1f0b1db6-7436-49fe-b053-ea152b060cdb")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D11") (unit 1)))))(label "L0" (at 106.68 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "05d2c298-591a-4b2c-9eee-1a9b4ab360b8"))(label "L2" (at 114.3 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "c872783b-2b45-4e45-a535-a74f2b48a2b0"))(symbol (lib_id "Device:LED") (at 165.1 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "97e91a98-636d-4330-8ab3-2b22539dc828") (property "Reference" "D12" (at 168.1 111.03 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 115.03 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 113.03 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "82314719-ae95-4d66-bb63-f8d9ef0d29a3")) (pin "2" (uuid "c3bf1d32-0355-42db-9190-ef9f8de618b8")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D12") (unit 1)))))(label "L1" (at 161.29 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "c9bd4a16-274f-4da8-8f03-9b0ef3e0b515"))(label "L2" (at 168.91 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "dd3caf84-de48-43f4-abe7-26ec0521374d"))(symbol (lib_id "Device:LED") (at 219.71 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4397b6e2-7409-45e8-af1e-fd00bcbd5548") (property "Reference" "D13" (at 222.71 111.03 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 115.03 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 113.03 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "8a296aa5-fe48-4f9b-a6f9-3a91beb6392d")) (pin "2" (uuid "8944a647-77d0-44eb-8c6c-4e271fe9a740")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D13") (unit 1)))))(label "L3" (at 215.9 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "8cafd8b5-0d6d-4e3b-a031-0dc3a9ac2d70"))(label "L2" (at 223.52 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "19d21e87-279e-4637-b8cf-515b50c79d94"))(symbol (lib_id "Device:LED") (at 275.59000000000003 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "b5fd61b4-83d8-49d7-b6d6-aded9e815a07") (property "Reference" "D14" (at 278.59000000000003 111.03 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 115.03 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 113.03 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "fd159646-b69e-4c69-a1ff-4b0204fa867d")) (pin "2" (uuid "8849a4e5-73c0-4abf-ac81-3184b3758946")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D14") (unit 1)))))(label "L4" (at 271.78 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "cf1dc1f3-c45e-426f-a9db-f0edf8bc090f"))(label "L2" (at 279.4 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "05fae345-ce2c-4328-af40-37de0bbb2f70"))(symbol (lib_id "Device:LED") (at 330.2 113.03 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "80929465-b99c-43ff-9fac-51524c828718") (property "Reference" "D15" (at 333.2 111.03 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 115.03 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 113.03 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "5197bdf5-b464-427d-93c8-3ad1467e85f7")) (pin "2" (uuid "d663ed76-3f99-4f48-841f-a25c49d1d309")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D15") (unit 1)))))(label "L5" (at 326.39 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3eb93846-b5cc-48eb-9f6a-fd96e7e16741"))(label "L2" (at 334.01 113.03 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3743ccdd-1cc7-4bd3-bf3b-a66e5dc81c9f"))(text "ARM 4 (Anode L3)" (at 98 139 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "108eac33-622b-4c8e-8950-a7f0ca37332c"))(symbol (lib_id "Device:LED") (at 110.49 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0515af0e-37d2-4a0c-96f6-44b89ea9246c") (property "Reference" "D16" (at 113.49 145.32 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 149.32 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "2eea4254-75fe-48ed-85dd-1869a6462b0d")) (pin "2" (uuid "180f0162-bab8-4e30-bc61-6bba871e144d")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D16") (unit 1)))))(label "L0" (at 106.68 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "d3f0fded-5e21-4b6d-849d-ae924e4b1846"))(label "L3" (at 114.3 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "dafde0b8-861e-4979-9191-622d6bb657db"))(symbol (lib_id "Device:LED") (at 165.1 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "231280fd-56ea-4519-8169-4e13d46eaa04") (property "Reference" "D17" (at 168.1 145.32 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 149.32 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "09cdc5a4-6c30-46ac-9416-825f49663948")) (pin "2" (uuid "03efdd39-d6d1-4d8d-9d3d-d56555838394")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D17") (unit 1)))))(label "L1" (at 161.29 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "42dc6bbb-4fa4-4c03-b0dc-b3019f2d5192"))(label "L3" (at 168.91 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "5aefb5ac-fd86-4e3d-9c48-3099613f75a5"))(symbol (lib_id "Device:LED") (at 219.71 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "d8a645ec-07e1-448e-98bf-330ce53a68a7") (property "Reference" "D18" (at 222.71 145.32 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 149.32 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "7de53d92-c75e-43d2-87a5-d5de30adb95b")) (pin "2" (uuid "2ead63fb-a4d3-4ae9-a163-6534ce2a7959")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D18") (unit 1)))))(label "L2" (at 215.9 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "042070d3-3937-4535-840d-2073064a8497"))(label "L3" (at 223.52 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "3a88721a-c363-424c-b1a4-9d6694cacbca"))(symbol (lib_id "Device:LED") (at 275.59000000000003 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c6045b5c-3c90-4384-b0d3-0299700527ec") (property "Reference" "D19" (at 278.59000000000003 145.32 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 149.32 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "d4da7820-0844-45fb-bed2-9abc0ba74bf6")) (pin "2" (uuid "76b7be73-ab70-4ca7-9c4c-ece3f30acc5c")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D19") (unit 1)))))(label "L4" (at 271.78 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "cd037955-9242-4baf-8330-8549cfe29e50"))(label "L3" (at 279.4 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "8a5d46c6-aab5-48a9-b483-328cc50f63a1"))(symbol (lib_id "Device:LED") (at 330.2 147.32 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9837473a-a5fe-4526-aa06-6f7d731354f5") (property "Reference" "D20" (at 333.2 145.32 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 149.32 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 147.32 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "b58aa3a2-514f-4092-a961-8f67be4af5d1")) (pin "2" (uuid "b5174179-22fd-4fb7-a8d8-73ee514ffa23")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D20") (unit 1)))))(label "L5" (at 326.39 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "6d2815f6-80c7-447f-af27-7627d48c8383"))(label "L3" (at 334.01 147.32 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "bed07ea0-e3ea-4d1c-9694-8e2b2c708a45"))(text "ARM 5 (Anode L4)" (at 98 173 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "72bf19a9-965d-4a26-9f16-5d16cea2e977"))(symbol (lib_id "Device:LED") (at 110.49 181.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1f6e560e-2ecf-43f8-9792-1964fd8e3b4b") (property "Reference" "D21" (at 113.49 179.61 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 183.61 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 181.61 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "e57abf7c-76af-46f9-841e-24b8fa05a0df")) (pin "2" (uuid "55c16f2d-bb3b-4562-bd1e-1330f44f084d")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D21") (unit 1)))))(label "L0" (at 106.68 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f25a07be-20ce-433b-966e-05f9a806d5b0"))(label "L4" (at 114.3 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "2a034a09-150f-4434-9e7b-3cd90f0989ec"))(symbol (lib_id "Device:LED") (at 165.1 181.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "680cd670-9f27-4b32-95e5-395115d2a9d9") (property "Reference" "D22" (at 168.1 179.61 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 183.61 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 181.61 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "3dccc9d7-6454-454e-a661-358c72d5f2fe")) (pin "2" (uuid "9a1dbf42-84b4-4858-b06a-bb690d3f0d78")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D22") (unit 1)))))(label "L1" (at 161.29 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "4d7d4106-adac-4d51-b298-544f880582c1"))(label "L4" (at 168.91 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "5290b5df-6632-4174-8759-b170d91840d1"))(symbol (lib_id "Device:LED") (at 219.71 181.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "31d5d703-b396-4402-bdaa-938c661940ce") (property "Reference" "D23" (at 222.71 179.61 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 183.61 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 181.61 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "4bbd04cf-5c36-49aa-b14a-da949f4ee1b2")) (pin "2" (uuid "b685c407-9f97-496e-a30e-585dacf27b99")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D23") (unit 1)))))(label "L2" (at 215.9 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "a2eb1f05-c47a-4272-8814-2cd55416375a"))(label "L4" (at 223.52 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "0b4213c2-655a-4412-863b-646f9d2606f1"))(symbol (lib_id "Device:LED") (at 275.59000000000003 181.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "21cb64af-7cfd-4ff2-bc29-af7a60690cd9") (property "Reference" "D24" (at 278.59000000000003 179.61 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 183.61 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 181.61 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "a57da9d1-99cf-432c-aa4f-34d0a034d01f")) (pin "2" (uuid "86b85a57-0fd6-478a-a7fd-c10ef319859b")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D24") (unit 1)))))(label "L3" (at 271.78 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "b825d54e-0662-411e-ba36-d36c488f422d"))(label "L4" (at 279.4 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "f35d0e36-1758-403d-a66d-5dad7ee55bc6"))(symbol (lib_id "Device:LED") (at 330.2 181.61 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "2eed23a7-fd9b-473c-b727-3e78c7e8bb57") (property "Reference" "D25" (at 333.2 179.61 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 183.61 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 181.61 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "f1ce7e0a-0ff4-41f9-9a83-f02a5e0ab482")) (pin "2" (uuid "5194a345-4e04-4473-9816-eb64f70dcffd")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D25") (unit 1)))))(label "L5" (at 326.39 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "7823547f-6419-464a-ba04-1af69ecbdec9"))(label "L4" (at 334.01 181.61 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "bf940972-45c7-4948-8c64-cf53a5f80918"))(text "ARM 6 (Anode L5)" (at 98 207 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "427fb4cb-064d-4742-8c3d-5155cb54fe29"))(symbol (lib_id "Device:LED") (at 110.49 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "09c6106a-d16d-45f3-9b19-ea413c159cff") (property "Reference" "D26" (at 113.49 212.63 0) (effects (font (size 1 1)))) (property "Value" "1206" (at 113.49 216.63 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_1206_3216Metric" (at 113.49 214.63 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "8aa37c33-3ee3-4bbb-a357-59bc8bfec817")) (pin "2" (uuid "9064e7ab-f975-44dc-9fba-d738e86572ea")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D26") (unit 1)))))(label "L0" (at 106.68 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "2e551f80-1c66-48b7-977a-df7848a44909"))(label "L5" (at 114.3 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "fca02223-78c4-456c-bdba-7581b8a622a8"))(symbol (lib_id "Device:LED") (at 165.1 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "404bcead-bf76-4c26-b659-f371458e4090") (property "Reference" "D27" (at 168.1 212.63 0) (effects (font (size 1 1)))) (property "Value" "0805" (at 168.1 216.63 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0805_2012Metric" (at 168.1 214.63 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "4b6b2598-4102-4f8b-b1fc-e2958d3a40c7")) (pin "2" (uuid "47b2705f-53f2-4a2a-8040-485f779b7e7c")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D27") (unit 1)))))(label "L1" (at 161.29 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "152456b0-4ab4-4bb2-a409-5caf661b4664"))(label "L5" (at 168.91 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "8ee2407a-0c48-4584-aeed-1370204a70ad"))(symbol (lib_id "Device:LED") (at 219.71 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "f7647a75-7460-46a2-a815-18e806f8224d") (property "Reference" "D28" (at 222.71 212.63 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 222.71 216.63 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 222.71 214.63 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "8221a1f2-21c7-469d-b194-926cf5433404")) (pin "2" (uuid "ce69ec60-06cc-40e2-a786-63df484d1fd4")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D28") (unit 1)))))(label "L2" (at 215.9 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "94f32484-37f1-4b60-ab83-ba1ae7e0125b"))(label "L5" (at 223.52 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "e7798a14-eb5c-484c-bf25-76030e27df24"))(symbol (lib_id "Device:LED") (at 275.59000000000003 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "bd64eff2-7e7b-4f05-9825-80f50ddc5526") (property "Reference" "D29" (at 278.59000000000003 212.63 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 278.59000000000003 216.63 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 278.59000000000003 214.63 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "ee0e47a5-02e7-40d3-a683-6a7807828b33")) (pin "2" (uuid "0c390f1d-dced-4758-8b95-113a777ffbc6")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D29") (unit 1)))))(label "L3" (at 271.78 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "7965899c-b73b-4396-8d76-3e59f431978b"))(label "L5" (at 279.4 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "a828e5e2-14e2-42f6-94c2-548a59f00972"))(symbol (lib_id "Device:LED") (at 330.2 214.63 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "c59cc66f-6299-4da3-8ddc-06b38dc54a61") (property "Reference" "D30" (at 333.2 212.63 0) (effects (font (size 1 1)))) (property "Value" "0603" (at 333.2 216.63 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_LED_0603_1608Metric" (at 333.2 214.63 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "84db8b26-a5e5-4900-9c7d-9cede15f9e34")) (pin "2" (uuid "119aac79-62cb-4346-8103-b0212cc822f1")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "D30") (unit 1)))))(label "L4" (at 326.39 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "6605b3ef-66ee-48ae-91ac-84308a1c88b9"))(label "L5" (at 334.01 214.63 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "41a095b6-a5e5-47f5-b5f8-5e23179f5e6b"))(symbol (lib_id "Device:Battery_Cell") (at 25.4 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0ac624d7-dd4c-4589-9919-0174cb4093eb") (property "Reference" "BT1" (at 28.4 137.7 0) (effects (font (size 1 1)))) (property "Value" "CR1220 / Keystone 3000" (at 28.4 141.7 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_BatteryHolder_Keystone_3000_1x12mm" (at 28.4 139.7 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "225052b7-9d5a-4457-a280-3db94650148b")) (pin "2" (uuid "8fcc470b-ca75-44a7-89f8-a41cff648346")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "BT1") (unit 1)))))(label "VCC" (at 25.4 134.62 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "d6535436-b5c1-42c3-a37a-273e291c3823"))(label "GND" (at 25.4 142.24 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "ccab1e44-0771-4c76-8490-a006f2ef83a0"))(symbol (lib_id "Switch:SW_Push") (at 59.69 139.7 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "9d36ddf6-6fff-479d-bb9e-dcbd106b5493") (property "Reference" "SW1" (at 62.69 137.7 0) (effects (font (size 1 1)))) (property "Value" "ALPS SKRK" (at 62.69 141.7 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_SW_Push_SPST_NO_Alps_SKRK" (at 62.69 139.7 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "c37f0e2d-8e8d-4a42-ba71-a806a7a8c8c2")) (pin "2" (uuid "263dd2fa-1fde-4689-9882-f62ffc7a5454")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "SW1") (unit 1)))))(label "BUTTON" (at 54.61 139.7 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "e59f05c8-3c93-43e0-a836-8a3db8f67037"))(label "GND" (at 64.77 139.7 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "6501cbcd-410b-46d1-a5ea-b2b9ea3d080f"))(symbol (lib_id "Device:C") (at 39.37 170.18 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "bb0d5e91-a6f4-4305-bf8b-1bd6184a0dfc") (property "Reference" "C1" (at 42.37 168.18 0) (effects (font (size 1 1)))) (property "Value" "4.7uF" (at 42.37 172.18 0) (effects (font (size 1 1)))) (property "Footprint" "Snowflake:Bare_C_0603_1608Metric" (at 42.37 170.18 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "18938057-6545-424b-bfc8-925bfa637089")) (pin "2" (uuid "0a7275f0-6b44-4cd1-a0a7-5810af561e5a")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "C1") (unit 1)))))(label "VCC" (at 39.37 166.37 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "4c31abd7-ed62-47de-9663-8a4a5298935d"))(label "GND" (at 39.37 173.99 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "9e9dd302-2526-48b4-af43-365ebeffb6cb"))(symbol (lib_id "Connector:TestPoint") (at 20.32 199.39000000000001 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "e2848877-9c35-41a2-bbba-63f516f855f4") (property "Reference" "TP1" (at 23.32 197.39000000000001 0) (effects (font (size 1 1)))) (property "Value" "UPDI" (at 23.32 201.39000000000001 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 23.32 199.39000000000001 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "f4e9582e-17ca-4d5f-bb2c-53f895855720")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "TP1") (unit 1)))))(label "UPDI" (at 20.32 199.39 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "850185d1-714d-4fd2-a18d-79e59383ff4d"))(symbol (lib_id "Connector:TestPoint") (at 39.37 199.39000000000001 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "1f3ae4e7-efa5-434b-b915-c2ae49785a2b") (property "Reference" "TP2" (at 42.37 197.39000000000001 0) (effects (font (size 1 1)))) (property "Value" "VCC" (at 42.37 201.39000000000001 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 42.37 199.39000000000001 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "901623f4-b5bc-4a2f-a519-3547b3bae00e")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "TP2") (unit 1)))))(label "VCC" (at 39.37 199.39 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "9524c801-5e46-40bf-b8f9-5f3b43bb7bec"))(symbol (lib_id "Connector:TestPoint") (at 59.69 199.39000000000001 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "4f3c105f-9cd7-4486-925f-ac6c5e6c3ac6") (property "Reference" "TP3" (at 62.69 197.39000000000001 0) (effects (font (size 1 1)))) (property "Value" "GND" (at 62.69 201.39000000000001 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 62.69 199.39000000000001 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "87f313f4-7e11-4e3e-8372-b3ada883152f")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "TP3") (unit 1)))))(label "GND" (at 59.69 199.39 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "cddf6d07-58eb-4d05-aff2-a9c336b38357"))(symbol (lib_id "power:PWR_FLAG") (at 20.32 224.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "6ce3e032-47ce-4ee7-9bcc-312ccd57dd65") (property "Reference" "#FLG01" (at 23.32 222.79 0) (effects (font (size 1 1)))) (property "Value" "VCC" (at 23.32 226.79 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 23.32 224.79 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "cfb498c8-9bb5-4ddf-8a3d-2d91a303db31")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "#FLG01") (unit 1)))))(label "VCC" (at 20.32 224.79 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "2c5f2bb2-c1eb-498f-a4f3-7233db678b39"))(symbol (lib_id "power:PWR_FLAG") (at 49.53 224.79 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "0f68a671-9526-47ac-b0c2-a60fb58d86ee") (property "Reference" "#FLG02" (at 52.53 222.79 0) (effects (font (size 1 1)))) (property "Value" "GND" (at 52.53 226.79 0) (effects (font (size 1 1)))) (property "Footprint" "" (at 52.53 224.79 0) (effects (font (size 1 1)) (hide yes))) (pin "1" (uuid "178adc8a-1c80-4f1a-891c-0131ed169c33")) (instances (project "Snowflake-compact" (path "/24dcb5db-17d4-486d-9456-fbaa4523dd92" (reference "#FLG02") (unit 1)))))(label "GND" (at 49.53 224.79 0) (effects (font (size .8 .8)) (justify left bottom)) (uuid "d5604bc7-a0c5-4a3a-ace8-736050dabef4"))(text "Compact Snowflake V3 (MCU-Only Charlieplexed)\n30 individually controlled LEDs on 6 GPIO lines (PA2..PA7); 0 resistors, 1 capacitor.\n0.8 mm, 2 copper layers. CR1220 replaceable on back." (at 100 259 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "a8d517b9-53f8-409c-b25c-2394297240ef")))

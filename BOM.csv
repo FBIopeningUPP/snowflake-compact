@@ -1,0 +1,11 @@
+Reference,Quantity,Part,Package,Notes
+U1,1,Microchip ATTINY406-MNR,VQFN20 3x3mm pitch0.4mm,Controller at front center; drives 30 LEDs directly via 6-pin Charlieplexing (PA2..PA7)
+D1 D6 D11 D16 D21 D26,6,Warm-white low-forward-voltage LED,1206,Inner LEDs; cathode pad 1 and anode pad 2
+D2 D7 D12 D17 D22 D27,6,Warm-white low-forward-voltage LED,0805,Middle LEDs; cathode pad 1 and anode pad 2
+Other D1-D30,18,Warm-white low-forward-voltage LED,0603,Tips and side branches; cathode pad 1 and anode pad 2
+C1,1,4.7uF 6.3V+ X5R/X7R ceramic,0603,Single VCC decoupling and pulse buffer capacitor next to U1
+SW1,1,ALPS SKRK normally-open tactile switch,3.9x2.9mm body,Front right; rotated 90 degrees
+BT1,1,Keystone 3000,SMD coin-cell retainer,Back center for replaceable CR1220 cell; 4mm square negative pad
+Battery,1,CR1220 primary lithium,12.5x2.0mm,Replaceable; never solder or recharge
+PCB,1,FR4 2-layer 0.8mm,26.2x31.8mm,HASL (or Lead-Free HASL) with white silkscreen snowflake art; standard 2-layer stack
+Hanger,1,Lightweight jewellery hook and jump ring,1.3mm PTH hole,2.1mm ENIG ring for wear resistance

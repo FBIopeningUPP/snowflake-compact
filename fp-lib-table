@@ -1,0 +1,1 @@
+(fp_lib_table (lib (name "Snowflake")(type "KiCad")(uri "${KIPRJMOD}/Snowflake.pretty")(options "")(descr "Silkscreen-free footprints for the snowflake")))

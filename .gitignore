@@ -1,0 +1,11 @@
+# KiCad temporary & backup files
+~*.lck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*-backups/
+_autosave-*
+*.ses
+*.dsn
+*.log
+.DS_Store
+__pycache__/

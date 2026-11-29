@@ -1,0 +1,344 @@
+(footprint "Bare_LED_0603_1608Metric"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "LED SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+	(tags "LED")
+	(property "Reference" "REF**"
+		(at 0 -1.43 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "a424d6a2-8a01-48bd-88e9-900dc8b8fd02")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED_0603_1608Metric"
+		(at 0 1.43 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "609bdb1e-b3bb-4e5a-8aca-14d61d8a7099")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "54afbd26-4b85-4cdd-bfc7-e2053af6bf9d")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "375014f4-5956-41ab-9e2a-ead32043a8cd")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.275 -0.30625)
+		(end -1.258349 -0.389962)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "76adf0ca-5263-4b3d-b557-6ce2144ac5ff")
+	)
+	(fp_line
+		(start -1.275 0.30625)
+		(end -1.275 -0.30625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "7c6d3701-39f4-4010-b679-32361c43cf64")
+	)
+	(fp_line
+		(start -1.258349 -0.389962)
+		(end -1.21093 -0.46093)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ac29c617-55b9-495f-8494-ac1de71c93e1")
+	)
+	(fp_line
+		(start -1.258349 0.389962)
+		(end -1.275 0.30625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "20f6db72-cd78-4d63-a44d-7dca23f9ac18")
+	)
+	(fp_line
+		(start -1.21093 -0.46093)
+		(end -1.139962 -0.508349)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9bb594d6-c168-4aa6-a3d9-25c244bb7651")
+	)
+	(fp_line
+		(start -1.21093 0.46093)
+		(end -1.258349 0.389962)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "34215f62-0486-4cc8-87cd-73a34427bb83")
+	)
+	(fp_line
+		(start -1.139962 -0.508349)
+		(end -1.05625 -0.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "23a39251-13a9-415b-ab4b-6e4e79302a4a")
+	)
+	(fp_line
+		(start -1.139962 0.508349)
+		(end -1.21093 0.46093)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "05841bce-baf2-47af-9c07-01b18a5ce6c6")
+	)
+	(fp_line
+		(start -1.05625 -0.525)
+		(end 1.05625 -0.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ce199d7c-219c-40f9-9368-3bed8855e6f5")
+	)
+	(fp_line
+		(start -1.05625 0.525)
+		(end -1.139962 0.508349)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8b5b3507-1c75-4307-9833-b4a081ebdb1f")
+	)
+	(fp_line
+		(start 1.05625 -0.525)
+		(end 1.139962 -0.508349)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "aee80a5d-4833-48f1-aa92-3d2a80ce4999")
+	)
+	(fp_line
+		(start 1.05625 0.525)
+		(end -1.05625 0.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "225a4af5-547a-49b4-88cc-755ddecd5054")
+	)
+	(fp_line
+		(start 1.139962 -0.508349)
+		(end 1.21093 -0.46093)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f0d17f1-54f2-4295-a2df-f8c38824856e")
+	)
+	(fp_line
+		(start 1.139962 0.508349)
+		(end 1.05625 0.525)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ad417c14-34d8-48c4-8699-b49a9b47cdf6")
+	)
+	(fp_line
+		(start 1.21093 -0.46093)
+		(end 1.258349 -0.389962)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "d6812c4c-2ac0-4a98-9f52-55e905c167ad")
+	)
+	(fp_line
+		(start 1.21093 0.46093)
+		(end 1.139962 0.508349)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a2953970-9e52-4ec3-b383-00227f8cef4c")
+	)
+	(fp_line
+		(start 1.258349 -0.389962)
+		(end 1.275 -0.30625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "41aaa1c3-aadb-479c-a564-a53c3e656c00")
+	)
+	(fp_line
+		(start 1.258349 0.389962)
+		(end 1.21093 0.46093)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1549fdd7-12a5-4460-bfe7-3b8a7963bbb0")
+	)
+	(fp_line
+		(start 1.275 -0.30625)
+		(end 1.275 0.30625)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ce9b7190-8728-4ca7-9955-f745d762fd84")
+	)
+	(fp_line
+		(start 1.275 0.30625)
+		(end 1.258349 0.389962)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "3abacf61-92a8-4dcc-8e70-9a4d8e9b341a")
+	)
+	(fp_line
+		(start -0.8 -0.1)
+		(end -0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "71559f32-df6a-493c-a2da-ea1d7a2ddf72")
+	)
+	(fp_line
+		(start -0.8 0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "c0ce6c57-afa6-49a6-a648-16356a234cbf")
+	)
+	(fp_line
+		(start -0.5 -0.4)
+		(end -0.8 -0.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "53d05806-0897-4869-bb31-7d7063fb682b")
+	)
+	(fp_line
+		(start 0.8 -0.4)
+		(end -0.5 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "65719bf2-0f3c-42f2-b439-8f700a241829")
+	)
+	(fp_line
+		(start 0.8 0.4)
+		(end 0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "303580a2-e6ac-426e-ae8f-348748c013f7")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "7ab27024-eb6c-4dab-bf49-d5b2eff3fe18")
+		(effects
+			(font
+				(size 0.4 0.4)
+				(thickness 0.06)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -0.7875 0)
+		(size 0.875 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "bc234729-7c5c-42f3-842e-e074babe9fe1")
+	)
+	(pad "2" smd roundrect
+		(at 0.7875 0)
+		(size 0.875 0.95)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9c742f0c-8628-4c3e-aa60-598205c45739")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3dmodels/LED_0603_1608Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
