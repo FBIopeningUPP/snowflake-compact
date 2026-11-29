@@ -65,8 +65,8 @@ Bare-metal AVR C firmware ([firmware/main.c](firmware/main.c)) running at `1.25 
 - [production/](production/) — ready-to-order [Snowflake-compact-gerbers.zip](production/Snowflake-compact-gerbers.zip), [JLCPCB-BOM.csv](production/JLCPCB-BOM.csv), [JLCPCB-CPL.csv](production/JLCPCB-CPL.csv)
 - [gerbers/](gerbers/) — 2-layer HASL Gerbers and Excellon drill file
 - [firmware/](firmware/) — `main.c` and `build.sh` (`avr-gcc`)
-- [zine/](zine/) — 6-page A5 hardware zine (`index.html` + `snowflake-compact-zine.pdf`)
-- [docs/](docs/) — 3D renders, lit showcase renders, and schematic PDF/PNG
+- [zine/](zine/) — hardware artwork poster (`snowflake-poster.png`, `snowflake-compact-zine.pdf`, `index.html`)
+- [docs/](docs/) — Blender Cycles lit 3D render, KiCad 3D renders, and schematic PDF/PNG
 - [BOM.csv](BOM.csv) & [LED-map.csv](LED-map.csv) — full bill of materials and Charlieplex matrix
 
 ---
