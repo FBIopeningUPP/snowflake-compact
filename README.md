@@ -3,12 +3,16 @@
 A **2-layer, resistorless, 30-LED interactive PCB earring** (`26.2 × 31.8 mm`, `0.8 mm` FR4) driven by a single **ATtiny406** microcontroller and a replaceable **CR1220** coin cell.
 
 <p align="center">
-  <img src="docs/3d-angled-black.png" alt="Snowflake Compact 3D Perspective (Black)" width="48%" />
-  &nbsp;&nbsp;
-  <img src="docs/showcase-lit-black.png" alt="Snowflake Compact Lit 3D Render (Black)" width="44%" />
+  <img src="zine/snowflake-poster.png" alt="Snowflake Compact Hardware Zine Poster" width="76%" />
 </p>
 
-> 📖 **Read the Hardware Zine:** [zine/snowflake-compact-zine.pdf](zine/snowflake-compact-zine.pdf) (6-page A5 printable zine) or view [zine/index.html](zine/index.html).
+<p align="center">
+  <img src="docs/3d-angled-lit-black.png" alt="Snowflake Compact Blender Cycles Lit 3D Render (Black)" width="48%" />
+  &nbsp;&nbsp;
+  <img src="docs/3d-angled-black.png" alt="Snowflake Compact 3D Perspective (Black)" width="44%" />
+</p>
+
+> 📖 **Hardware Zine Poster:** [zine/snowflake-compact-zine.pdf](zine/snowflake-compact-zine.pdf) | [zine/snowflake-poster.png](zine/snowflake-poster.png) | [zine/index.html](zine/index.html)
 
 ---
 
