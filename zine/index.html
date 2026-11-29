@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Snowflake Compact — Hardware Zine</title>
+  <title>Snowflake Compact — Artwork</title>
   <style>
     @page {
       size: 1200px 1500px;
@@ -18,39 +18,36 @@
       width: 1200px;
       height: 1500px;
       overflow: hidden;
-      background: #06070a;
+      background: #050609;
       color: #f8fafc;
       font-family: "Inter", "DejaVu Sans", system-ui, -apple-system, sans-serif;
       -webkit-print-color-adjust: exact;
       print-color-adjust: exact;
     }
 
-    .poster {
+    .artwork {
       position: relative;
       width: 1200px;
       height: 1500px;
       background:
-        radial-gradient(ellipse 68% 48% at 50% 48%, rgba(251, 191, 36, 0.14) 0%, rgba(251, 191, 36, 0.03) 45%, transparent 72%),
-        radial-gradient(circle at 18% 12%, rgba(56, 189, 248, 0.08) 0%, transparent 46%),
-        radial-gradient(circle at 86% 86%, rgba(245, 158, 11, 0.08) 0%, transparent 48%),
-        linear-gradient(165deg, #07080d 0%, #0b0d14 55%, #06070a 100%);
+        radial-gradient(circle at 50% 53%, rgba(253, 224, 130, 0.20) 0%, rgba(245, 158, 11, 0.06) 36%, transparent 66%),
+        radial-gradient(circle at 18% 15%, rgba(148, 163, 184, 0.08) 0%, transparent 45%),
+        radial-gradient(circle at 84% 86%, rgba(251, 191, 36, 0.07) 0%, transparent 48%),
+        linear-gradient(170deg, #06070c 0%, #090b12 52%, #040508 100%);
       overflow: hidden;
     }
 
-    /* Swirling contour background */
-    .bg-waves {
+    .bg-art {
       position: absolute;
       inset: 0;
       width: 1200px;
       height: 1500px;
       pointer-events: none;
-      opacity: 0.65;
     }
 
-    /* Bold condensed poster title */
     .header {
       position: absolute;
-      top: 56px;
+      top: 66px;
       left: 0;
       right: 0;
       text-align: center;
@@ -59,280 +56,97 @@
     .title {
       font-family: "Impact", "Arial Narrow", "DejaVu Sans", sans-serif;
       font-weight: 900;
-      font-size: 152px;
-      line-height: 0.92;
-      letter-spacing: 3px;
+      font-size: 148px;
+      line-height: 0.9;
+      letter-spacing: 6px;
       text-transform: uppercase;
-      background: linear-gradient(180deg, #ffffff 15%, #e2e8f0 58%, #64748b 100%);
+      background: linear-gradient(180deg, #ffffff 18%, #e2e8f0 60%, #64748b 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      filter: drop-shadow(0 10px 28px rgba(0, 0, 0, 0.85));
+      filter: drop-shadow(0 12px 32px rgba(0, 0, 0, 0.9));
     }
-    .subtitle {
+    .sub {
       margin-top: 14px;
       font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 22px;
+      font-size: 19px;
       font-weight: 700;
-      letter-spacing: 7px;
-      color: #fde68a;
+      letter-spacing: 14px;
+      color: rgba(253, 230, 138, 0.85);
       text-transform: uppercase;
-      text-shadow: 0 2px 14px rgba(251, 191, 36, 0.35);
     }
 
-    /* Subtle giant vertical watermark on left (RIN nod) */
-    .side-tag {
+    .pcb-glow {
       position: absolute;
-      left: 34px;
-      top: 635px;
-      transform: rotate(-90deg) translateX(-50%);
-      transform-origin: left top;
-      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 16px;
-      font-weight: 700;
-      letter-spacing: 6px;
-      color: rgba(148, 163, 184, 0.38);
-      text-transform: uppercase;
-      z-index: 3;
-      white-space: nowrap;
-    }
-
-    /* Warm atmospheric halo behind PCB */
-    .pcb-halo {
-      position: absolute;
-      left: 250px;
+      left: 200px;
       top: 340px;
-      width: 700px;
-      height: 700px;
+      width: 800px;
+      height: 800px;
       border-radius: 50%;
-      background: radial-gradient(circle, rgba(253, 224, 130, 0.22) 0%, rgba(251, 191, 36, 0.08) 42%, transparent 72%);
-      filter: blur(22px);
+      background: radial-gradient(circle, rgba(254, 240, 180, 0.24) 0%, rgba(251, 191, 36, 0.08) 44%, transparent 72%);
+      filter: blur(28px);
       z-index: 2;
       pointer-events: none;
     }
 
-    /* Blender Cycles transparent hero PCB */
     .pcb-hero {
       position: absolute;
-      left: 40px;
-      top: 210px;
-      width: 1120px;
-      height: 960px;
+      left: -30px;
+      top: 185px;
+      width: 1260px;
+      height: 1080px;
       object-fit: contain;
       z-index: 5;
-      filter: drop-shadow(0 28px 44px rgba(0, 0, 0, 0.85));
+      filter: drop-shadow(0 36px 56px rgba(0, 0, 0, 0.92));
       pointer-events: none;
     }
 
-    /* Callout overlay SVG */
-    .callouts-svg {
+    .signature {
       position: absolute;
-      inset: 0;
-      width: 1200px;
-      height: 1500px;
+      bottom: 54px;
+      left: 0;
+      right: 0;
+      text-align: center;
       z-index: 6;
-      pointer-events: none;
-    }
-
-    /* Callout text blocks */
-    .callout {
-      position: absolute;
-      z-index: 7;
-    }
-    .callout-title {
-      font-family: "Impact", "Arial Narrow", "DejaVu Sans", sans-serif;
-      font-size: 30px;
-      letter-spacing: 1.5px;
-      color: #fde68a;
+      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 7px;
+      color: rgba(226, 232, 240, 0.55);
       text-transform: uppercase;
-      line-height: 1.05;
-      text-shadow: 0 2px 12px rgba(0, 0, 0, 0.9);
-    }
-    .callout-sub {
-      margin-top: 5px;
-      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 13.5px;
-      font-weight: 700;
-      line-height: 1.45;
-      letter-spacing: 1px;
-      color: #e2e8f0;
-      text-transform: uppercase;
-      text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
-    }
-
-    .callout-mcu {
-      left: 56px;
-      top: 344px;
-      width: 240px;
-    }
-    .callout-leds {
-      left: 888px;
-      top: 340px;
-      width: 268px;
-    }
-    .callout-sw {
-      left: 874px;
-      top: 938px;
-      width: 276px;
-    }
-
-    /* Footer */
-    .footer {
-      position: absolute;
-      left: 56px;
-      right: 56px;
-      bottom: 48px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      z-index: 7;
-      border-top: 1px solid rgba(148, 163, 184, 0.22);
-      padding-top: 26px;
-    }
-
-    .maker-block .made-by {
-      font-family: "Impact", "Arial Narrow", "DejaVu Sans", sans-serif;
-      font-size: 44px;
-      letter-spacing: 2px;
-      color: #ffffff;
-      line-height: 1;
-      margin-bottom: 12px;
-    }
-    .maker-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-top: 8px;
-      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 21px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      color: #e2e8f0;
-    }
-    .maker-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background: #fde68a;
-      box-shadow: 0 0 10px rgba(253, 230, 138, 0.8);
-      flex-shrink: 0;
-    }
-
-    .spec-block {
-      text-align: right;
-      max-width: 470px;
-    }
-    .spec-blurb {
-      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 15.5px;
-      line-height: 1.55;
-      color: #cbd5e1;
-      margin-bottom: 14px;
-    }
-    .spec-pills {
-      display: flex;
-      justify-content: flex-end;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-    .pill {
-      font-family: "JetBrains Mono", "DejaVu Sans Mono", monospace;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid rgba(253, 230, 138, 0.35);
-      background: rgba(15, 23, 42, 0.72);
-      color: #fde68a;
     }
   </style>
 </head>
 <body>
-  <div class="poster">
-    <!-- Swirling organic dark graphic lines -->
-    <svg class="bg-waves" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <div class="artwork">
+    <svg class="bg-art" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
       <defs>
-        <linearGradient id="waveWarm" x1="0" y1="0" x2="1200" y2="1500" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#fde68a" stop-opacity="0.18" />
+        <linearGradient id="g1" x1="0" y1="0" x2="1200" y2="1500" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#fde68a" stop-opacity="0.22" />
           <stop offset="50%" stop-color="#94a3b8" stop-opacity="0.10" />
-          <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.20" />
         </linearGradient>
       </defs>
-      <path d="M-80 260 C 210 120, 440 420, 760 280 C 980 185, 1120 80, 1280 210" stroke="url(#waveWarm)" stroke-width="2.2" />
-      <path d="M-90 320 C 220 180, 460 480, 790 340 C 1010 245, 1140 140, 1290 270" stroke="url(#waveWarm)" stroke-width="1.4" />
-      <path d="M-100 980 C 180 860, 390 1120, 740 990 C 980 900, 1120 1050, 1300 920" stroke="url(#waveWarm)" stroke-width="2.2" />
-      <path d="M-100 1045 C 190 925, 410 1185, 760 1055 C 1000 965, 1140 1115, 1300 985" stroke="url(#waveWarm)" stroke-width="1.3" />
-      <path d="M180 -60 C 310 320, 60 640, 290 980 C 440 1200, 210 1380, 320 1560" stroke="rgba(148,163,184,0.12)" stroke-width="1.8" />
-      <path d="M980 -40 C 860 290, 1130 620, 910 960 C 760 1190, 1020 1370, 880 1550" stroke="rgba(253,230,138,0.12)" stroke-width="1.8" />
-      <circle cx="600" cy="690" r="390" stroke="rgba(253,230,138,0.08)" stroke-width="1.2" stroke-dasharray="6 10" />
-      <circle cx="600" cy="690" r="470" stroke="rgba(148,163,184,0.07)" stroke-width="1" />
+      <!-- Swirling organic contours -->
+      <path d="M-120 310 C 200 130, 480 460, 820 290 C 1020 190, 1140 90, 1320 240" stroke="url(#g1)" stroke-width="2" />
+      <path d="M-120 375 C 210 195, 490 525, 840 355 C 1040 255, 1160 155, 1320 305" stroke="url(#g1)" stroke-width="1.2" />
+      <path d="M-120 1070 C 190 920, 440 1210, 780 1040 C 1010 925, 1150 1120, 1320 970" stroke="url(#g1)" stroke-width="2" />
+      <path d="M-120 1135 C 200 985, 450 1275, 790 1105 C 1020 990, 1160 1185, 1320 1035" stroke="url(#g1)" stroke-width="1.2" />
+      <path d="M160 -80 C 310 340, 40 680, 280 1040 C 440 1280, 200 1420, 310 1580" stroke="rgba(148,163,184,0.12)" stroke-width="1.6" />
+      <path d="M1040 -60 C 890 320, 1140 660, 910 1020 C 760 1255, 1010 1410, 890 1580" stroke="rgba(253,230,138,0.12)" stroke-width="1.6" />
+      <!-- Subtle geometric orbital rings -->
+      <circle cx="600" cy="740" r="430" stroke="rgba(253,230,138,0.10)" stroke-width="1.2" stroke-dasharray="5 11" />
+      <circle cx="600" cy="740" r="520" stroke="rgba(148,163,184,0.08)" stroke-width="1" />
     </svg>
 
-    <!-- Header -->
     <header class="header">
       <div class="title">SNOWFLAKE</div>
-      <div class="subtitle">COMPACT &bull; 2-LAYER &bull; 30 LEDs &bull; 0 RESISTORS</div>
+      <div class="sub">COMPACT</div>
     </header>
 
-    <div class="side-tag">26.2 &times; 31.8 MM &bull; 0.8 MM FR4 &bull; BLACK HASL</div>
+    <div class="pcb-glow"></div>
+    <img class="pcb-hero" src="assets/pcb_lit_transparent.png" alt="Snowflake Compact Artwork" />
 
-    <!-- Glow & Hero Blender Cycles Render -->
-    <div class="pcb-halo"></div>
-    <img class="pcb-hero" src="assets/pcb_lit_transparent.png" alt="Snowflake Compact 3D Blender Render" />
-
-    <!-- Callout Leader Lines -->
-    <svg class="callouts-svg" viewBox="0 0 1200 1500" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <!-- ATTINY406 (U1 at 589, 694) -> top-left elbow (290, 370) -->
-      <polyline points="589,694 316,370 286,370" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <circle cx="589" cy="694" r="5" fill="#fde68a" />
-      <circle cx="589" cy="694" r="10" stroke="#fde68a" stroke-opacity="0.45" stroke-width="1.5" />
-
-      <!-- 30x LEDs (D5 at 721, 521) -> top-right elbow (875, 366) -->
-      <polyline points="721,521 845,366 875,366" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <circle cx="721" cy="521" r="5" fill="#fde68a" />
-      <circle cx="721" cy="521" r="10" stroke="#fde68a" stroke-opacity="0.45" stroke-width="1.5" />
-
-      <!-- ALPS SKRK (SW1 at 747, 720) -> bottom-right elbow (864, 964) -->
-      <polyline points="747,720 834,964 864,964" stroke="#fde68a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
-      <circle cx="747" cy="720" r="5" fill="#fde68a" />
-      <circle cx="747" cy="720" r="10" stroke="#fde68a" stroke-opacity="0.45" stroke-width="1.5" />
-    </svg>
-
-    <!-- Callout Text Labels -->
-    <div class="callout callout-mcu">
-      <div class="callout-title">ATTINY406-MFR</div>
-      <div class="callout-sub">20-PIN UQFN &bull; 4 KB FLASH<br/>6 CHARLIEPLEXED MODES</div>
-    </div>
-
-    <div class="callout callout-leds">
-      <div class="callout-title">30&times; WARM LEDs</div>
-      <div class="callout-sub">6 GPIO PINS &bull; 0 RESISTORS<br/>1206 / 0805 / 0603 ARRAY</div>
-    </div>
-
-    <div class="callout callout-sw">
-      <div class="callout-title">ALPS SKRK</div>
-      <div class="callout-sub">TACTILE MODE + DEEP SLEEP<br/>CR1220 &bull; 2.65V CUTOFF</div>
-    </div>
-
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="maker-block">
-        <div class="made-by">MADE BY:</div>
-        <div class="maker-row"><span class="maker-dot"></span><span>FBIopeningUPP</span></div>
-        <div class="maker-row"><span class="maker-dot"></span><span>github.com/FBIopeningUPP/snowflake-compact</span></div>
-      </div>
-
-      <div class="spec-block">
-        <div class="spec-blurb">
-          A miniature 2-layer interactive PCB snowflake earring driven directly from 6 ATtiny406 I/O pins with zero current-limiting resistors and replaceable CR1220 coin cell power.
-        </div>
-        <div class="spec-pills">
-          <span class="pill">OPEN HARDWARE</span>
-          <span class="pill">KICAD 10</span>
-          <span class="pill">BLENDER CYCLES</span>
-        </div>
-      </div>
-    </footer>
+    <div class="signature">FBIOPENINGUPP</div>
   </div>
 </body>
 </html>
