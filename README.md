@@ -1,3 +1,7 @@
+<!-- boardrepo-badge:v1 -->
+[![View on BoardRepo](https://boardrepo.com/badge/github.svg?v=2)](https://boardrepo.com/b/048dc3a7-22f2-487f-ab61-a92667023f62?ref=github-readme)
+<!-- /boardrepo-badge:v1 -->
+
 # Snowflake Compact
 
 A **2-layer, resistorless, 30-LED interactive PCB earring** (`26.2 × 31.8 mm`, `0.8 mm` FR4) driven by a single **ATtiny406** microcontroller and a replaceable **CR1220** coin cell.
